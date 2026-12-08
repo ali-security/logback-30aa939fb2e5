@@ -1,4 +1,8 @@
 language: java
+jdk: openjdk8
+script:
+  - mvn test -B
+  - python .github/scripts/surefire_report.py
 notifications:
   email:
       - notification@qos.ch
